@@ -1,0 +1,8 @@
+﻿fastapi==0.115.0
+uvicorn[standard]==0.31.0
+sqlalchemy==2.0.35
+pydantic==2.9.2
+python-dotenv==1.0.1
+asyncpg==0.29.0
+numpy==2.1.1
+simpy==4.1.0
